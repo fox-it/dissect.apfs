@@ -25,7 +25,7 @@ classifiers = [
   "Topic :: Utilities",
 ]
 dependencies = [
-    "dissect.cstruct>=4,<5",
+    "dissect.cstruct>=5.0.dev,<6",
     "dissect.fve>=4.2,<5",
     "dissect.util>=3.23,<4",
     "asn1crypto",
@@ -40,7 +40,7 @@ repository = "https://github.com/fox-it/dissect.apfs"
 
 [project.optional-dependencies]
 dev = [
-    "dissect.cstruct>=4.0.dev,<5.0.dev",
+    "dissect.cstruct>=5.0.dev,<6.0.dev",
     "dissect.fve[dev]>=4.2.dev,<5.0.dev",
     "dissect.util>=3.23.dev,<4.0.dev",
 ]
